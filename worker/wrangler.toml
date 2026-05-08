@@ -1,0 +1,15 @@
+name = "google-sales-assistant-api"
+main = "src/index.js"
+compatibility_date = "2025-08-01"
+
+[vars]
+ENVIRONMENT = "production"
+DEFAULT_PM_EMAIL = "angela@company.com"
+# RESEND_FROM_EMAIL = "noreply@yourdomain.com"
+# GEMINI_API_KEY, RESEND_API_KEY 請在 Cloudflare dashboard / wrangler secret 設定
+
+[[d1_databases]]
+binding = "DB"
+database_name = "quotebot-db"
+# TODO: replace with your real D1 database id for remote deploy
+database_id = "636c42d0-2ac4-499d-9fab-65e4a891568c"
